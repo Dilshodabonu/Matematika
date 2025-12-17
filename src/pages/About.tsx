@@ -7,7 +7,7 @@ const About = () => {
   return (
     <div className="min-h-screen bg-gradient-to-br from-slate-50 via-blue-50 to-indigo-50">
       {/* Hero Section */}
-      <section className="py-20 px-4">
+     {/*} <section className="py-20 px-4">
         <div className="container mx-auto">
           <div className="text-center max-w-4xl mx-auto">
             <Badge className="bg-blue-100 text-blue-700 hover:bg-blue-200 mb-6">
@@ -26,7 +26,7 @@ const About = () => {
             </p>
           </div>
         </div>
-      </section>
+      </section>*/}
 
       {/* Mission & Vision */}
       <section className="py-16 px-4 bg-white/50">

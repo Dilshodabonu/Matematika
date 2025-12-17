@@ -87,7 +87,7 @@ const Courses = () => {
   return (
     <div className="min-h-screen bg-gradient-to-br from-slate-50 via-blue-50 to-indigo-50">
       {/* Hero Section */}
-      <section className="py-20 px-4">
+     {/*} <section className="py-20 px-4">
         <div className="container mx-auto">
           <div className="text-center max-w-4xl mx-auto">
             <Badge className="bg-blue-100 text-blue-700 hover:bg-blue-200 mb-6">
@@ -106,7 +106,7 @@ const Courses = () => {
             </p>
           </div>
         </div>
-      </section>
+      </section>*/}
 
       {/* Courses Grid */}
       <section className="py-16 px-4">

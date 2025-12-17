@@ -122,7 +122,7 @@ const Books = () => {
   return (
     <div className="min-h-screen bg-gradient-to-br from-slate-50 via-blue-50 to-indigo-50">
       {/* Hero Section */}
-      <section className="py-20 px-4">
+    {/*} <section className="py-20 px-4">
         <div className="container mx-auto">
         <div className="text-center max-w-4xl mx-auto">
             <Badge className="bg-blue-100 text-blue-700 hover:bg-blue-200 mb-6">
@@ -135,13 +135,13 @@ const Books = () => {
               <br />
               <span className="text-gray-800">kitoblar</span>
             </h1>
-          {/*} <p className="text-xl text-gray-600 leading-relaxed">
+          <p className="text-xl text-gray-600 leading-relaxed">
               Matematika bo'yicha eng yaxshi kitoblar va qo'llanmalar to'plami. 
               Professional mualliflar tomonidan yozilgan sifatli adabiyotlar.
-            </p>*/}
+            </p>
           </div>
         </div>
-      </section>
+      </section>*/}
 
       {/* Categories */}
       <section className="py-8 px-4 bg-white/50">
@@ -230,7 +230,7 @@ const Books = () => {
                       </Button>
                       <Button size="sm" className="bg-gradient-to-r from-blue-600 to-indigo-600 text-white">
                         <Download className="w-4 h-4 mr-2" />
-                        Yuklab olish
+                         <a href="https://ilmlar.uz/wp-content/uploads/2024/11/Didaktik-oyinlar-Boshlangich.pdf?ysclid=mja7uypnlu435192558">Yuklab olish</a> 
                       </Button>
                     </div>
                   </div>

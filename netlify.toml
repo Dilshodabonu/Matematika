@@ -1,0 +1,17 @@
+# Netlify configuration to ensure pnpm is used and install doesn't fail due to frozen lockfile.
+[build]
+  # Explicitly install without frozen lockfile then run the Vite build
+  command = "pnpm install --no-frozen-lockfile && pnpm run build"
+  publish = "dist"
+
+[build.environment]
+  # Use a modern Node version compatible with Vite 5 / current dependencies
+  NODE_VERSION = "18"
+  # Ensure pnpm doesn't enforce a frozen lockfile during Netlify install step
+  PNPM_FLAGS = "--no-frozen-lockfile"
+
+[context.production.environment]
+  NODE_VERSION = "18"
+  PNPM_FLAGS = "--no-frozen-lockfile"
+
+
