@@ -9,7 +9,7 @@ const Contact = () => {
   return (
     <div className="min-h-screen bg-gradient-to-br from-slate-50 via-blue-50 to-indigo-50">
       {/* Hero Section */}
-      <section className="py-20 px-4">
+      {/*<section className="py-20 px-4">
         <div className="container mx-auto">
           <div className="text-center max-w-4xl mx-auto">
             <Badge className="bg-blue-100 text-blue-700 hover:bg-blue-200 mb-6">
@@ -28,7 +28,7 @@ const Contact = () => {
             </p>
           </div>
         </div>
-      </section>
+      </section>*/}
 
       {/* Contact Info & Form */}
       <section className="py-16 px-4">
@@ -127,13 +127,13 @@ const Contact = () => {
                         <label className="block text-sm font-medium text-gray-700 mb-2">
                           Ism
                         </label>
-                        <Input placeholder="Ismingizni kiriting" />
+                        <Input placeholder="Ismingizni kiriting" id="name" name="name" type="text"  required aria-required="true"  />
                       </div>
                       <div>
                         <label className="block text-sm font-medium text-gray-700 mb-2">
                           Familiya
                         </label>
-                        <Input placeholder="Familiyangizni kiriting" />
+                        <Input placeholder="Familiyangizni kiriting" id="name" name="name" type="text" required aria-required="true"  />
                       </div>
                     </div>
 
@@ -141,14 +141,14 @@ const Contact = () => {
                       <label className="block text-sm font-medium text-gray-700 mb-2">
                         Telefon raqam
                       </label>
-                      <Input placeholder="+998 90 123 45 67" />
+                      <Input placeholder="+998 90 123 45 67" id="telefon" name="telefon" type="tel"  />
                     </div>
 
                     <div>
                       <label className="block text-sm font-medium text-gray-700 mb-2">
                         Elektron pochta
                       </label>
-                      <Input type="email" placeholder="email@example.com" />
+                      <Input type="email" placeholder="email@example.com" id="email" name="email"  required aria-required="true"  />
                     </div>
 
                     <div>

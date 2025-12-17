@@ -16,7 +16,9 @@ const Books = () => {
       rating: 4.9,
       downloads: 3200,
       price: "Bepul",
-      cover: "bg-gradient-to-br from-blue-600 to-indigo-700"
+      cover: "bg-gradient-to-br from-blue-600 to-indigo-700",
+      coverImage: "/images/cover-1.jpg",
+      fileUrl: "/files/book-1.pdf"
     },
     {
       id: 2,
