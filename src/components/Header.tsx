@@ -23,6 +23,7 @@ const Header = () => {
             <Link to="/courses" className="text-gray-700 hover:text-blue-600 transition-colors font-medium whitespace-nowrap">Kurslar</Link>
             <Link to="/materials" className="text-gray-700 hover:text-blue-600 transition-colors font-medium whitespace-nowrap">Darslik</Link>
             <Link to="/books" className="text-gray-700 hover:text-blue-600 transition-colors font-medium whitespace-nowrap">Kitoblar</Link>
+            <Link to="/formulas" className="text-gray-700 hover:text-blue-600 transition-colors font-medium whitespace-nowrap">Formulalar</Link>
             <Link to="/test" className="text-gray-700 hover:text-blue-600 transition-colors font-medium whitespace-nowrap">Test</Link>
             <Link to="/contact" className="text-gray-700 hover:text-blue-600 transition-colors font-medium whitespace-nowrap">Aloqa</Link>
           </nav>
